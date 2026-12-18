@@ -33,7 +33,7 @@ jobs:
       - name: Stage website files
         run: |
           mkdir public
-          cp index.html app.js styles.css public/
+          cp index.html app.js styles.css qr-book-now.png public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
